@@ -82,7 +82,7 @@ public class DetailActivity extends AppCompatActivity {
                             ".\n- Emna & Adem");
 
             Intent chooser = Intent.createChooser(emailIntent, "Envoyer la demande");
-            
+
             if (emailIntent.resolveActivity(getPackageManager()) != null) {
                 startActivity(chooser);
             } else if (smsIntent.resolveActivity(getPackageManager()) != null) {
