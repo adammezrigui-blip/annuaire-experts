@@ -3,7 +3,7 @@ package tn.fsegt.annuaireexperts;
 import java.util.ArrayList;
 
 public class DonneesExperts {
-    // il base de donnee il locale feha 12 expert andhom esm , metier , mail , age , tarif se3a , tel , etc... 
+    // il base de donnee il locale feha 12 expert andhom esm , metier , mail , age , tarif se3a , tel , etc...
     public static ArrayList<Expert> getExperts() {
         ArrayList<Expert> liste = new ArrayList<>();
         liste.add(new Expert("Ali Ben Salah","Plombier",45,"22111111","ali@mail.tn",36.8065,10.1815,true, android.R.drawable.ic_menu_compass));
